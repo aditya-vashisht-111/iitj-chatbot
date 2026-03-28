@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIT Jodhpur BS AI & DS | Virtual Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for a professional color theme */
+        :root {
+            --primary-dark: #0F172A; /* Deep Slate */
+            --accent-blue: #2563EB; /* Vibrant Tech Blue */
+            --bg-light: #F8FAFC; /* Off-white background */
+            --text-main: #334155;
+            --text-muted: #64748B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Top Navigation Bar */
+        header {
+            background: white;
+            padding: 1.2rem 5%;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--accent-blue);
+        }
+
+        /* Hero Landing Section */
+        .hero {
+            text-align: center;
+            padding: 6rem 5% 4rem;
+            background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto 2rem;
+        }
+
+        .pulse-text {
+            display: inline-block;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent-blue);
+            background: #DBEAFE;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            margin-top: 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Information Cards Grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+            text-align: left;
+            border-top: 4px solid var(--accent-blue);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary-dark);
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary-dark);
+            color: white;
+            margin-top: auto;
+        }
+
+        footer p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero { padding: 4rem 5% 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">IITJ <span>AI & DS Assistant</span></div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Your Future in AI Starts Here.</h1>
+            <p>Welcome to the unofficial virtual portal. Get instant, accurate answers about the IIT Jodhpur BS AI & DS program—no wait times, no endless searching.</p>
+            <div class="pulse-text">
+                👇 Click the chat widget in the bottom right corner to begin!
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="card">
+                <h3>No JEE Required</h3>
+                <p>Learn how to apply through the exclusive qualifying test without needing standard entrance exam scores. Ask the bot about eligibility!</p>
+            </div>
+            <div class="card">
+                <h3>Stackable Degree</h3>
+                <p>Discover the flexibility of multiple exits. Earn a Certificate in Year 1, a Diploma in Year 2, or go all the way to a BS Degree.</p>
+            </div>
+            <div class="card">
+                <h3>100+ AI Tools</h3>
+                <p>Ask our virtual assistant about the cutting-edge curriculum featuring modern tools like Devin AI, Claude, and GPT-4.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>A Data Science & RAG Architecture Portfolio Project.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.75rem;">Not officially affiliated with IIT Jodhpur administration.</p>
+    </footer>
+
+    <script src="https://app.wotnot.io/chat-widget/3SAVDk7eDzVP070758555672qVRzxqRJ.js" defer></script>
+
+</body>
+</html>
